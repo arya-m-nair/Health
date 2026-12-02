@@ -1,0 +1,2016 @@
+{
+  "_readme": "Seed data for the Gain app. Weekday-indexed arrays use 0 = Sunday ... 6 = Saturday. grams are COOKED weight per portion. kind: C carbs, P protein, V veg/dal/fruit, D dairy. inBowl = liquid or curry served in a bowl beside the plate. {milk} is replaced with the profile milk brand (or Lactose-free milk).",
+  "kinds": {
+    "C": "Carbs",
+    "P": "Protein",
+    "V": "Veg, dal and fruit",
+    "D": "Dairy"
+  },
+  "fullPlateGrams": 650,
+  "home": {
+    "breakfastByWeekday": [
+      {
+        "name": "Egg bhurji and parathas",
+        "components": [
+          {
+            "food": "Egg bhurji, 3 eggs",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Parathas ×2",
+            "grams": 160,
+            "kind": "C",
+            "inBowl": false
+          }
+        ],
+        "kcal": 650,
+        "protein": 26
+      },
+      {
+        "name": "Masala dosa and eggs",
+        "components": [
+          {
+            "food": "Masala dosa ×2",
+            "grams": 300,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Boiled eggs ×2",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Sambar",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 640,
+        "protein": 24
+      },
+      {
+        "name": "Idli and omelette",
+        "components": [
+          {
+            "food": "Idli ×4",
+            "grams": 160,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Omelette, 3 eggs",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Coconut chutney",
+            "grams": 40,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Sambar",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 620,
+        "protein": 30
+      },
+      {
+        "name": "Poha and eggs",
+        "components": [
+          {
+            "food": "Poha with peanuts",
+            "grams": 200,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Boiled eggs ×3",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Banana",
+            "grams": 120,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 600,
+        "protein": 25
+      },
+      {
+        "name": "Upma and omelette",
+        "components": [
+          {
+            "food": "Vegetable upma",
+            "grams": 220,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Masala omelette, 3 eggs",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 620,
+        "protein": 26
+      },
+      {
+        "name": "Egg paratha",
+        "components": [
+          {
+            "food": "Parathas ×2",
+            "grams": 160,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Egg filling, 2 eggs",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Curd",
+            "grams": 100,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 640,
+        "protein": 28
+      },
+      {
+        "name": "Pesarattu and eggs",
+        "components": [
+          {
+            "food": "Pesarattu ×2",
+            "grams": 240,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Boiled eggs ×2",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Ginger chutney",
+            "grams": 30,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 560,
+        "protein": 30
+      }
+    ],
+    "mainByWeekday": [
+      {
+        "name": "Chicken curry and rice",
+        "components": [
+          {
+            "food": "Rice",
+            "grams": 250,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken curry",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Salad",
+            "grams": 80,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Dal",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 850,
+        "protein": 50
+      },
+      {
+        "name": "Chicken biryani",
+        "components": [
+          {
+            "food": "Biryani rice",
+            "grams": 280,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Biryani chicken",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Boiled egg",
+            "grams": 50,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Raita",
+            "grams": 120,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 900,
+        "protein": 45
+      },
+      {
+        "name": "Rajma chawal and chicken fry",
+        "components": [
+          {
+            "food": "Rice",
+            "grams": 220,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken fry",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Rajma",
+            "grams": 180,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 880,
+        "protein": 45
+      },
+      {
+        "name": "Egg curry and rotis",
+        "components": [
+          {
+            "food": "Rotis ×3",
+            "grams": 120,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Rice",
+            "grams": 100,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Egg curry, 3 eggs",
+            "grams": 220,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Curd",
+            "grams": 100,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 820,
+        "protein": 34
+      },
+      {
+        "name": "Chettinad chicken meal",
+        "components": [
+          {
+            "food": "Rice",
+            "grams": 250,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chettinad chicken",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Beans poriyal",
+            "grams": 100,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Rasam",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 860,
+        "protein": 46
+      },
+      {
+        "name": "Chicken keema and rotis",
+        "components": [
+          {
+            "food": "Rotis ×3",
+            "grams": 120,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken keema",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Dal",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 840,
+        "protein": 50
+      },
+      {
+        "name": "Chicken 65 and sambar rice",
+        "components": [
+          {
+            "food": "Sambar rice",
+            "grams": 300,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken 65",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Curd",
+            "grams": 100,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 870,
+        "protein": 44
+      }
+    ]
+  },
+  "kerala": {
+    "breakfastByWeekday": [
+      {
+        "name": "Appam and egg curry",
+        "components": [
+          {
+            "food": "Appam ×3",
+            "grams": 180,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Egg curry, 2 eggs",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 560,
+        "protein": 20
+      },
+      {
+        "name": "Puttu, kadala and eggs",
+        "components": [
+          {
+            "food": "Puttu",
+            "grams": 200,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Boiled eggs ×2",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Kadala curry",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 620,
+        "protein": 28
+      },
+      {
+        "name": "Idiyappam and chicken stew",
+        "components": [
+          {
+            "food": "Idiyappam ×4",
+            "grams": 180,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken stew",
+            "grams": 200,
+            "kind": "P",
+            "inBowl": true
+          }
+        ],
+        "kcal": 600,
+        "protein": 28
+      },
+      {
+        "name": "Dosa and egg roast",
+        "components": [
+          {
+            "food": "Dosa ×3",
+            "grams": 240,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Egg roast, 2 eggs",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 600,
+        "protein": 22
+      },
+      {
+        "name": "Puttu, pazham and omelette",
+        "components": [
+          {
+            "food": "Puttu",
+            "grams": 200,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Kerala banana",
+            "grams": 120,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Omelette, 2 eggs",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 580,
+        "protein": 20
+      },
+      {
+        "name": "Palappam and chicken curry",
+        "components": [
+          {
+            "food": "Palappam ×3",
+            "grams": 180,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken curry",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 620,
+        "protein": 30
+      },
+      {
+        "name": "Upma, banana and eggs",
+        "components": [
+          {
+            "food": "Rava upma",
+            "grams": 200,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Kerala banana",
+            "grams": 120,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Boiled eggs ×2",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 560,
+        "protein": 20
+      }
+    ],
+    "lunchByWeekday": [
+      {
+        "name": "Matta rice and chicken fry",
+        "components": [
+          {
+            "food": "Matta rice",
+            "grams": 280,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken fry",
+            "grams": 120,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Thoran",
+            "grams": 100,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Sambar",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 880,
+        "protein": 40
+      },
+      {
+        "name": "Matta rice and nadan chicken curry",
+        "components": [
+          {
+            "food": "Matta rice",
+            "grams": 280,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Nadan chicken curry",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Avial",
+            "grams": 120,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 860,
+        "protein": 45
+      },
+      {
+        "name": "Malabar chicken biryani",
+        "components": [
+          {
+            "food": "Biryani rice",
+            "grams": 280,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Biryani chicken",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Raita",
+            "grams": 100,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 900,
+        "protein": 42
+      },
+      {
+        "name": "Matta rice and egg roast",
+        "components": [
+          {
+            "food": "Matta rice",
+            "grams": 280,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Egg roast, 3 eggs",
+            "grams": 200,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Cabbage thoran",
+            "grams": 100,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Rasam",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 820,
+        "protein": 30
+      },
+      {
+        "name": "Matta rice and pepper chicken",
+        "components": [
+          {
+            "food": "Matta rice",
+            "grams": 280,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Kurumulaku chicken",
+            "grams": 170,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Beans thoran",
+            "grams": 100,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Moru curry",
+            "grams": 150,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 860,
+        "protein": 44
+      },
+      {
+        "name": "Kappa and chicken curry",
+        "components": [
+          {
+            "food": "Kappa",
+            "grams": 300,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken curry",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 820,
+        "protein": 40
+      },
+      {
+        "name": "Matta rice and varutharacha chicken",
+        "components": [
+          {
+            "food": "Matta rice",
+            "grams": 250,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Varutharacha chicken",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Thoran",
+            "grams": 100,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Sambar",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 870,
+        "protein": 46
+      }
+    ],
+    "dinnerByWeekday": [
+      {
+        "name": "Chapati and chicken curry",
+        "components": [
+          {
+            "food": "Chapati ×3",
+            "grams": 120,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken curry",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 720,
+        "protein": 42
+      },
+      {
+        "name": "Porotta and chicken roast",
+        "components": [
+          {
+            "food": "Kerala porotta ×2",
+            "grams": 180,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken roast",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 820,
+        "protein": 40
+      },
+      {
+        "name": "Kanji, payar and eggs",
+        "components": [
+          {
+            "food": "Boiled eggs ×2",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Cherupayar thoran",
+            "grams": 120,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Rice kanji",
+            "grams": 350,
+            "kind": "C",
+            "inBowl": true
+          }
+        ],
+        "kcal": 600,
+        "protein": 26
+      },
+      {
+        "name": "Idiyappam and egg curry",
+        "components": [
+          {
+            "food": "Idiyappam ×4",
+            "grams": 180,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Egg curry, 3 eggs",
+            "grams": 220,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 660,
+        "protein": 24
+      },
+      {
+        "name": "Chapati and egg roast",
+        "components": [
+          {
+            "food": "Chapati ×3",
+            "grams": 120,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Egg roast, 3 eggs",
+            "grams": 200,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 680,
+        "protein": 28
+      },
+      {
+        "name": "Appam and chicken stew",
+        "components": [
+          {
+            "food": "Appam ×3",
+            "grams": 180,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken stew",
+            "grams": 220,
+            "kind": "P",
+            "inBowl": true
+          }
+        ],
+        "kcal": 700,
+        "protein": 34
+      },
+      {
+        "name": "Dosa and chicken chukka",
+        "components": [
+          {
+            "food": "Dosa ×3",
+            "grams": 240,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken chukka",
+            "grams": 150,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Chutney",
+            "grams": 40,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 720,
+        "protein": 38
+      }
+    ]
+  },
+  "middleEast": {
+    "_index": "breakfast[dayOfMonth % 4], lunch[dayOfMonth % 3], dinner[(dayOfMonth + 1) % 3]",
+    "breakfast": [
+      {
+        "name": "Shakshuka and pita",
+        "components": [
+          {
+            "food": "Pita ×2",
+            "grams": 120,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Shakshuka, 3 eggs",
+            "grams": 250,
+            "kind": "P",
+            "inBowl": false
+          }
+        ],
+        "kcal": 620,
+        "protein": 26
+      },
+      {
+        "name": "Zaatar manakish and eggs",
+        "components": [
+          {
+            "food": "Zaatar manakish",
+            "grams": 150,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Boiled eggs ×2",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Labneh",
+            "grams": 60,
+            "kind": "D",
+            "inBowl": false
+          }
+        ],
+        "kcal": 640,
+        "protein": 24
+      },
+      {
+        "name": "Foul, pita and omelette",
+        "components": [
+          {
+            "food": "Pita ×2",
+            "grams": 120,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Omelette, 2 eggs",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Foul medames",
+            "grams": 200,
+            "kind": "V",
+            "inBowl": true
+          }
+        ],
+        "kcal": 620,
+        "protein": 28
+      },
+      {
+        "name": "Arabic breakfast platter",
+        "components": [
+          {
+            "food": "Pita",
+            "grams": 60,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Eggs ×2",
+            "grams": 100,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Halloumi",
+            "grams": 60,
+            "kind": "D",
+            "inBowl": false
+          },
+          {
+            "food": "Hummus",
+            "grams": 100,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 600,
+        "protein": 30
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Chicken shawarma and laban",
+        "components": [
+          {
+            "food": "Wrap bread",
+            "grams": 160,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken shawarma",
+            "grams": 200,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Garlic sauce",
+            "grams": 30,
+            "kind": "D",
+            "inBowl": false
+          },
+          {
+            "food": "Laban, 250 ml",
+            "grams": 250,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 900,
+        "protein": 48
+      },
+      {
+        "name": "Chicken machboos",
+        "components": [
+          {
+            "food": "Spiced rice",
+            "grams": 300,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Daqous salad",
+            "grams": 60,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 880,
+        "protein": 45
+      },
+      {
+        "name": "Mixed grill plate",
+        "components": [
+          {
+            "food": "Rice or bread",
+            "grams": 200,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Shish tawook and kebab",
+            "grams": 200,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Fattoush",
+            "grams": 80,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Hummus",
+            "grams": 100,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 900,
+        "protein": 52
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Chicken mandi",
+        "components": [
+          {
+            "food": "Mandi rice",
+            "grams": 300,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Mandi chicken",
+            "grams": 200,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Tomato salsa",
+            "grams": 50,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 900,
+        "protein": 50
+      },
+      {
+        "name": "Shish tawook plate",
+        "components": [
+          {
+            "food": "Pita ×2",
+            "grams": 120,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Shish tawook",
+            "grams": 200,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Hummus",
+            "grams": 100,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Garlic sauce",
+            "grams": 30,
+            "kind": "D",
+            "inBowl": false
+          }
+        ],
+        "kcal": 820,
+        "protein": 50
+      },
+      {
+        "name": "Chicken kabsa",
+        "components": [
+          {
+            "food": "Kabsa rice",
+            "grams": 300,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Chicken",
+            "grams": 180,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Salad",
+            "grams": 60,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 860,
+        "protein": 45
+      }
+    ]
+  },
+  "early": {
+    "_index": "weekday % 3",
+    "items": [
+      {
+        "name": "Milk and banana",
+        "components": [
+          {
+            "food": "Banana",
+            "grams": 120,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "{milk}, 250 ml",
+            "grams": 250,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 330,
+        "protein": 9
+      },
+      {
+        "name": "Soaked almonds, dates and milk",
+        "components": [
+          {
+            "food": "Soaked almonds ×8",
+            "grams": 10,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Dates ×3",
+            "grams": 24,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "{milk}, 200 ml",
+            "grams": 200,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 300,
+        "protein": 9
+      },
+      {
+        "name": "Peanut butter toast and banana",
+        "components": [
+          {
+            "food": "Toast",
+            "grams": 30,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Peanut butter, 1 tbsp",
+            "grams": 16,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Banana",
+            "grams": 120,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 290,
+        "protein": 7
+      }
+    ]
+  },
+  "betweenMeals": {
+    "_index": "weekday % 2",
+    "items": [
+      {
+        "name": "Curd, banana and honey",
+        "components": [
+          {
+            "food": "Banana",
+            "grams": 120,
+            "kind": "V",
+            "inBowl": false
+          },
+          {
+            "food": "Honey, 1 tbsp",
+            "grams": 20,
+            "kind": "C",
+            "inBowl": false
+          },
+          {
+            "food": "Curd",
+            "grams": 150,
+            "kind": "D",
+            "inBowl": true
+          }
+        ],
+        "kcal": 300,
+        "protein": 10,
+        "madeBy": "you"
+      },
+      {
+        "name": "Trail mix and an apple",
+        "components": [
+          {
+            "food": "Trail mix",
+            "grams": 40,
+            "kind": "P",
+            "inBowl": false
+          },
+          {
+            "food": "Apple",
+            "grams": 150,
+            "kind": "V",
+            "inBowl": false
+          }
+        ],
+        "kcal": 300,
+        "protein": 7,
+        "madeBy": "you"
+      }
+    ]
+  },
+  "preGym": {
+    "name": "Peanut butter banana toast",
+    "components": [
+      {
+        "food": "Toast ×2",
+        "grams": 60,
+        "kind": "C",
+        "inBowl": false
+      },
+      {
+        "food": "Peanut butter, 2 tbsp",
+        "grams": 32,
+        "kind": "P",
+        "inBowl": false
+      },
+      {
+        "food": "Banana",
+        "grams": 120,
+        "kind": "V",
+        "inBowl": false
+      }
+    ],
+    "kcal": 420,
+    "protein": 14,
+    "madeBy": "you"
+  },
+  "postGymGainer": {
+    "name": "Mass gainer shake",
+    "components": [
+      {
+        "food": "Maxxn mass gainer, 1 serving",
+        "grams": 75,
+        "kind": "C",
+        "inBowl": false
+      },
+      {
+        "food": "{milk}, 300 ml",
+        "grams": 300,
+        "kind": "D",
+        "inBowl": true
+      }
+    ],
+    "kcal": 560,
+    "protein": 28,
+    "madeBy": "you",
+    "note": "Make it fresh after the gym, it takes a minute. Numbers vary by tub, so check the label."
+  },
+  "postGymPlain": {
+    "name": "Milk and eggs",
+    "components": [
+      {
+        "food": "Boiled eggs ×2",
+        "grams": 100,
+        "kind": "P",
+        "inBowl": false
+      },
+      {
+        "food": "{milk}, 300 ml",
+        "grams": 300,
+        "kind": "D",
+        "inBowl": true
+      }
+    ],
+    "kcal": 380,
+    "protein": 22,
+    "madeBy": "you"
+  },
+  "eveningSnack": {
+    "usual": {
+      "name": "Chicken sandwich and lassi",
+      "components": [
+        {
+          "food": "Chicken sandwich",
+          "grams": 180,
+          "kind": "C",
+          "inBowl": false
+        },
+        {
+          "food": "Sweet lassi",
+          "grams": 250,
+          "kind": "D",
+          "inBowl": true
+        }
+      ],
+      "kcal": 520,
+      "protein": 30,
+      "madeBy": "extra",
+      "askCook": "Make 1 chicken sandwich and 250 ml sweet lassi (keep in the fridge)"
+    },
+    "kerala": {
+      "name": "Pazham pori and chaya",
+      "components": [
+        {
+          "food": "Pazham pori ×2",
+          "grams": 120,
+          "kind": "C",
+          "inBowl": false
+        },
+        {
+          "food": "Chaya with milk, 150 ml",
+          "grams": 150,
+          "kind": "D",
+          "inBowl": true
+        }
+      ],
+      "kcal": 410,
+      "protein": 7
+    },
+    "middleeast": {
+      "name": "Dates, nuts and laban",
+      "components": [
+        {
+          "food": "Dates ×5",
+          "grams": 40,
+          "kind": "V",
+          "inBowl": false
+        },
+        {
+          "food": "Almonds and cashews",
+          "grams": 30,
+          "kind": "P",
+          "inBowl": false
+        },
+        {
+          "food": "Laban, 250 ml",
+          "grams": 250,
+          "kind": "D",
+          "inBowl": true
+        }
+      ],
+      "kcal": 430,
+      "protein": 12
+    }
+  },
+  "bedtime": {
+    "name": "Warm milk and dates",
+    "components": [
+      {
+        "food": "Dates ×2",
+        "grams": 16,
+        "kind": "V",
+        "inBowl": false
+      },
+      {
+        "food": "{milk} with turmeric, 250 ml",
+        "grams": 250,
+        "kind": "D",
+        "inBowl": true
+      }
+    ],
+    "kcal": 300,
+    "protein": 9,
+    "madeBy": "you"
+  },
+  "topUp": {
+    "name": "Extra milk and banana",
+    "components": [
+      {
+        "food": "Banana",
+        "grams": 120,
+        "kind": "V",
+        "inBowl": false
+      },
+      {
+        "food": "{milk}, 250 ml",
+        "grams": 250,
+        "kind": "D",
+        "inBowl": true
+      }
+    ],
+    "kcal": 330,
+    "protein": 9,
+    "madeBy": "you"
+  },
+  "dailyExtras": [
+    {
+      "name": "Boiled eggs",
+      "components": [
+        {
+          "food": "Boiled eggs ×3",
+          "grams": 150,
+          "kind": "P",
+          "inBowl": false
+        }
+      ],
+      "kcal": 230,
+      "protein": 19,
+      "askCook": "Boil 3 eggs (10 minutes), peel and keep in the fridge",
+      "minutesToMake": 10,
+      "id": "eggs"
+    },
+    {
+      "name": "Chicken breast sandwich",
+      "components": [
+        {
+          "food": "Bread ×2",
+          "grams": 60,
+          "kind": "C",
+          "inBowl": false
+        },
+        {
+          "food": "Pepper chicken breast",
+          "grams": 100,
+          "kind": "P",
+          "inBowl": false
+        },
+        {
+          "food": "Onion and tomato",
+          "grams": 40,
+          "kind": "V",
+          "inBowl": false
+        }
+      ],
+      "kcal": 380,
+      "protein": 32,
+      "askCook": "Make 1 pepper chicken breast sandwich, with about 130 g raw breast",
+      "minutesToMake": 15,
+      "id": "sandwich"
+    },
+    {
+      "name": "Egg bhurji roll",
+      "components": [
+        {
+          "food": "Roti",
+          "grams": 40,
+          "kind": "C",
+          "inBowl": false
+        },
+        {
+          "food": "Egg bhurji, 2 eggs",
+          "grams": 110,
+          "kind": "P",
+          "inBowl": false
+        }
+      ],
+      "kcal": 330,
+      "protein": 15,
+      "askCook": "Make 1 egg bhurji roll: 2 eggs rolled in a roti",
+      "minutesToMake": 10,
+      "id": "roll"
+    },
+    {
+      "name": "Pepper chicken breast bites",
+      "components": [
+        {
+          "food": "Pepper chicken breast",
+          "grams": 120,
+          "kind": "P",
+          "inBowl": false
+        },
+        {
+          "food": "Cucumber",
+          "grams": 60,
+          "kind": "V",
+          "inBowl": false
+        }
+      ],
+      "kcal": 240,
+      "protein": 36,
+      "askCook": "Pan-fry 160 g raw chicken breast with pepper and salt, cut into bites",
+      "minutesToMake": 15,
+      "id": "bites"
+    },
+    {
+      "name": "Chana chaat with egg",
+      "components": [
+        {
+          "food": "Boiled chana",
+          "grams": 120,
+          "kind": "V",
+          "inBowl": false
+        },
+        {
+          "food": "Boiled egg",
+          "grams": 50,
+          "kind": "P",
+          "inBowl": false
+        },
+        {
+          "food": "Onion and tomato",
+          "grams": 40,
+          "kind": "V",
+          "inBowl": false
+        }
+      ],
+      "kcal": 290,
+      "protein": 17,
+      "askCook": "Make chana chaat: 1 cup boiled chana, 1 chopped boiled egg, onion and tomato",
+      "minutesToMake": 10,
+      "id": "chaat"
+    }
+  ],
+  "suggestions": {
+    "usual": {
+      "snacks": [
+        {
+          "name": "Peanut chikki, 2 pieces",
+          "kcal": 210,
+          "protein": 6
+        },
+        {
+          "name": "Dry fruit laddoo ×2",
+          "kcal": 300,
+          "protein": 6
+        },
+        {
+          "name": "Trail mix, 40 g",
+          "kcal": 220,
+          "protein": 6
+        },
+        {
+          "name": "Boiled eggs ×2",
+          "kcal": 155,
+          "protein": 13
+        },
+        {
+          "name": "Paneer tikka, 100 g",
+          "kcal": 280,
+          "protein": 18
+        },
+        {
+          "name": "Chicken sandwich",
+          "kcal": 350,
+          "protein": 22
+        }
+      ],
+      "drinks": [
+        {
+          "name": "Banana milkshake, 300 ml",
+          "kcal": 380,
+          "protein": 12
+        },
+        {
+          "name": "Mango lassi, 300 ml",
+          "kcal": 330,
+          "protein": 9
+        },
+        {
+          "name": "Badam milk, 250 ml",
+          "kcal": 300,
+          "protein": 10
+        }
+      ]
+    },
+    "kerala": {
+      "snacks": [
+        {
+          "name": "Pazham pori ×2",
+          "kcal": 300,
+          "protein": 4
+        },
+        {
+          "name": "Chicken cutlet ×2",
+          "kcal": 300,
+          "protein": 16
+        },
+        {
+          "name": "Egg puffs",
+          "kcal": 280,
+          "protein": 8
+        },
+        {
+          "name": "Unniyappam ×3",
+          "kcal": 240,
+          "protein": 3
+        },
+        {
+          "name": "Banana chips, 30 g",
+          "kcal": 160,
+          "protein": 1
+        }
+      ],
+      "drinks": [
+        {
+          "name": "Chaya with milk",
+          "kcal": 110,
+          "protein": 3
+        },
+        {
+          "name": "Sambharam, 250 ml",
+          "kcal": 60,
+          "protein": 3
+        },
+        {
+          "name": "Tender coconut water",
+          "kcal": 45,
+          "protein": 1
+        }
+      ]
+    },
+    "middleeast": {
+      "snacks": [
+        {
+          "name": "Dates ×5 with almonds",
+          "kcal": 300,
+          "protein": 6
+        },
+        {
+          "name": "Hummus with pita",
+          "kcal": 350,
+          "protein": 10
+        },
+        {
+          "name": "Halloumi wrap",
+          "kcal": 420,
+          "protein": 20
+        },
+        {
+          "name": "Small chicken shawarma",
+          "kcal": 450,
+          "protein": 25
+        }
+      ],
+      "drinks": [
+        {
+          "name": "Avocado juice, 300 ml",
+          "kcal": 400,
+          "protein": 5
+        },
+        {
+          "name": "Laban, 250 ml",
+          "kcal": 150,
+          "protein": 8
+        },
+        {
+          "name": "Karak chai",
+          "kcal": 160,
+          "protein": 4
+        }
+      ]
+    }
+  },
+  "commonFoods": [
+    {
+      "name": "Chicken biryani, restaurant plate",
+      "kcal": 1000,
+      "protein": 40
+    },
+    {
+      "name": "Kerala porotta and chicken curry",
+      "kcal": 800,
+      "protein": 35
+    },
+    {
+      "name": "Chicken fried rice",
+      "kcal": 750,
+      "protein": 30
+    },
+    {
+      "name": "Masala dosa",
+      "kcal": 400,
+      "protein": 8
+    },
+    {
+      "name": "Burger",
+      "kcal": 550,
+      "protein": 25
+    },
+    {
+      "name": "Pizza, 2 slices",
+      "kcal": 500,
+      "protein": 20
+    },
+    {
+      "name": "Egg sandwich",
+      "kcal": 350,
+      "protein": 16
+    },
+    {
+      "name": "Samosa ×2",
+      "kcal": 520,
+      "protein": 8
+    },
+    {
+      "name": "Vada pav",
+      "kcal": 300,
+      "protein": 7
+    },
+    {
+      "name": "Maggi",
+      "kcal": 400,
+      "protein": 9
+    },
+    {
+      "name": "Chai with sugar",
+      "kcal": 120,
+      "protein": 3
+    },
+    {
+      "name": "Café latte",
+      "kcal": 190,
+      "protein": 10
+    },
+    {
+      "name": "Fresh fruit juice",
+      "kcal": 200,
+      "protein": 2
+    },
+    {
+      "name": "Cake slice",
+      "kcal": 350,
+      "protein": 4
+    }
+  ],
+  "workouts": {
+    "Push": [
+      {
+        "exercise": "Bench press",
+        "sets": "4 × 8"
+      },
+      {
+        "exercise": "Overhead press",
+        "sets": "4 × 8"
+      },
+      {
+        "exercise": "Incline dumbbell press",
+        "sets": "3 × 10"
+      },
+      {
+        "exercise": "Lateral raises",
+        "sets": "4 × 12–15"
+      },
+      {
+        "exercise": "Triceps pushdown",
+        "sets": "3 × 12"
+      },
+      {
+        "exercise": "Overhead triceps extension",
+        "sets": "3 × 12"
+      }
+    ],
+    "Pull": [
+      {
+        "exercise": "Lat pulldown or pull-ups",
+        "sets": "4 × 8–10"
+      },
+      {
+        "exercise": "Barbell row",
+        "sets": "4 × 8"
+      },
+      {
+        "exercise": "Seated cable row",
+        "sets": "3 × 10"
+      },
+      {
+        "exercise": "Face pulls",
+        "sets": "3 × 15"
+      },
+      {
+        "exercise": "Rear delt fly",
+        "sets": "3 × 15"
+      },
+      {
+        "exercise": "Barbell curl",
+        "sets": "3 × 10"
+      },
+      {
+        "exercise": "Hammer curl",
+        "sets": "3 × 12"
+      }
+    ],
+    "Legs": [
+      {
+        "exercise": "Squat",
+        "sets": "4 × 8"
+      },
+      {
+        "exercise": "Romanian deadlift",
+        "sets": "3 × 10"
+      },
+      {
+        "exercise": "Leg press",
+        "sets": "3 × 12"
+      },
+      {
+        "exercise": "Walking lunges",
+        "sets": "3 × 10 each leg"
+      },
+      {
+        "exercise": "Leg curl",
+        "sets": "3 × 12"
+      },
+      {
+        "exercise": "Calf raises",
+        "sets": "4 × 15"
+      }
+    ]
+  },
+  "defaultProfile": {
+    "name": "Arya",
+    "sex": "",
+    "age": "",
+    "heightCm": "",
+    "weightKg": "",
+    "goalKg": "",
+    "wake": "10:30",
+    "firstMeal": "12:00",
+    "sleep": "02:30",
+    "workStart": "17:00",
+    "workEnd": "02:30",
+    "workDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "gym": "14:30",
+    "restDay": 0,
+    "exercise": true,
+    "massGainer": true,
+    "milk": "Amul Gold",
+    "cookBreakfast": true,
+    "extras": [
+      "eggs",
+      "sandwich",
+      "roll",
+      "bites",
+      "chaat"
+    ],
+    "hometown": "Palakkad, Kerala",
+    "allergies": [],
+    "doctorNotes": "",
+    "doctorKcal": "",
+    "doctorProtein": "",
+    "fitbit": false,
+    "fitbitSleep": true,
+    "drtrust": false,
+    "appleHealth": {
+      "on": false,
+      "read": {},
+      "write": {}
+    },
+    "cycle": {
+      "on": false,
+      "length": 28,
+      "periodLen": 5
+    }
+  },
+  "defaultTrips": [
+    {
+      "id": "t1",
+      "place": "hometown",
+      "name": "Palakkad, Kerala",
+      "start": "2026-12-05",
+      "end": "2026-12-12",
+      "work": "wfh",
+      "workout": false,
+      "cuisine": "kerala",
+      "wake": "",
+      "sleep": "",
+      "free": false
+    },
+    {
+      "id": "t2",
+      "place": "dubai",
+      "name": "Dubai",
+      "start": "2026-12-20",
+      "end": "2026-12-26",
+      "work": "off",
+      "workout": false,
+      "cuisine": "middleeast",
+      "wake": "08:30",
+      "sleep": "00:30",
+      "free": true
+    }
+  ],
+  "appleHealth": {
+    "read": [
+      {
+        "id": "weight",
+        "title": "Weight",
+        "subtitle": "From Dr Trust or anything else you weigh with"
+      },
+      {
+        "id": "bmi",
+        "title": "BMI and body fat",
+        "subtitle": "From your Dr Trust scale"
+      },
+      {
+        "id": "steps",
+        "title": "Steps and active energy",
+        "subtitle": "From your iPhone or other apps"
+      },
+      {
+        "id": "sleep",
+        "title": "Sleep",
+        "subtitle": "Bedtime and wake time"
+      },
+      {
+        "id": "hr",
+        "title": "Heart rate",
+        "subtitle": "Resting heart rate"
+      },
+      {
+        "id": "cycle",
+        "title": "Cycle tracking",
+        "subtitle": "Period days you've logged in Health"
+      }
+    ],
+    "write": [
+      {
+        "id": "energy",
+        "title": "Calories eaten",
+        "subtitle": "Each meal you mark as done"
+      },
+      {
+        "id": "protein",
+        "title": "Protein",
+        "subtitle": "From the same meals"
+      },
+      {
+        "id": "water",
+        "title": "Water",
+        "subtitle": "Every glass and bottle"
+      },
+      {
+        "id": "workouts",
+        "title": "Workouts",
+        "subtitle": "Gym sessions, with start and end time"
+      },
+      {
+        "id": "wlog",
+        "title": "Weight",
+        "subtitle": "When you log it here"
+      },
+      {
+        "id": "period",
+        "title": "Period starts",
+        "subtitle": "So Flo and other apps can read them"
+      }
+    ]
+  }
+}

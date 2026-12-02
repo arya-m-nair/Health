@@ -1,0 +1,605 @@
+{
+  "_readme": "Expected outputs from the prototype engine for a TEST profile (not real data). Swift port must reproduce these. Profile: female, 26 y, 165 cm, 50 kg, goal 56 kg, all other values = defaultProfile in SeedData.json, one logged period start 2026-11-30, cycle tracking off. Times are 24h HH:mm local; times after midnight wrap.",
+  "testProfile": {
+    "name": "Arya",
+    "sex": "female",
+    "age": 26,
+    "heightCm": 165,
+    "weightKg": 50,
+    "goalKg": 56,
+    "wake": "10:30",
+    "firstMeal": "12:00",
+    "sleep": "02:30",
+    "workStart": "17:00",
+    "workEnd": "02:30",
+    "workDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "gym": "14:30",
+    "restDay": 0,
+    "exercise": true,
+    "massGainer": true,
+    "milk": "Amul Gold",
+    "cookBreakfast": true,
+    "extras": [
+      "eggs",
+      "sandwich",
+      "roll",
+      "bites",
+      "chaat"
+    ],
+    "hometown": "Palakkad, Kerala",
+    "allergies": [],
+    "doctorNotes": "",
+    "doctorKcal": "",
+    "doctorProtein": "",
+    "fitbit": false,
+    "fitbitSleep": true,
+    "drtrust": false,
+    "appleHealth": {
+      "on": false,
+      "read": {},
+      "write": {}
+    },
+    "cycle": {
+      "on": false,
+      "length": 28,
+      "periodLen": 5
+    }
+  },
+  "days": [
+    {
+      "date": "2026-12-03",
+      "weekday": "Thu",
+      "trip": null,
+      "work": "office",
+      "workout": "Push",
+      "targets": {
+        "kcal": 2400,
+        "protein": 90,
+        "waterMl": 2250
+      },
+      "plannedKcal": 2670,
+      "plannedProtein": 131,
+      "meals": [
+        {
+          "key": "early",
+          "slot": "After brushing",
+          "time": "11:00",
+          "name": "Soaked almonds, dates and milk",
+          "madeBy": "you",
+          "kcal": 300,
+          "protein": 9,
+          "components": [
+            "Soaked almonds ×8 10g",
+            "Dates ×3 24g",
+            "Amul Gold milk, 200 ml 200g"
+          ]
+        },
+        {
+          "key": "breakfast",
+          "slot": "Breakfast",
+          "time": "12:00",
+          "name": "Upma and omelette",
+          "madeBy": "cook",
+          "kcal": 400,
+          "protein": 17,
+          "components": [
+            "Vegetable upma 140g",
+            "Masala omelette, 3 eggs 100g"
+          ]
+        },
+        {
+          "key": "post",
+          "slot": "After gym",
+          "time": "15:45",
+          "name": "Mass gainer shake",
+          "madeBy": "you",
+          "kcal": 560,
+          "protein": 28,
+          "components": [
+            "Maxxn mass gainer, 1 serving 75g",
+            "Amul Gold milk, 300 ml 300g"
+          ]
+        },
+        {
+          "key": "lunch",
+          "slot": "Lunch",
+          "time": "16:30",
+          "name": "Chettinad chicken meal",
+          "madeBy": "cook",
+          "kcal": 560,
+          "protein": 30,
+          "components": [
+            "Rice 160g",
+            "Chettinad chicken, breast 120g",
+            "Beans poriyal 70g",
+            "Rasam 100g"
+          ]
+        },
+        {
+          "key": "extra",
+          "slot": "Snack",
+          "time": "19:00",
+          "name": "Chana chaat with egg",
+          "madeBy": "extra",
+          "kcal": 290,
+          "protein": 17,
+          "components": [
+            "Boiled chana 120g",
+            "Boiled egg 50g",
+            "Onion and tomato 40g"
+          ]
+        },
+        {
+          "key": "dinner",
+          "slot": "Dinner",
+          "time": "21:30",
+          "name": "Chettinad chicken meal",
+          "madeBy": "cook",
+          "kcal": 560,
+          "protein": 30,
+          "components": [
+            "Rice 160g",
+            "Chettinad chicken, breast 120g",
+            "Beans poriyal 70g",
+            "Rasam 100g"
+          ]
+        }
+      ],
+      "timeline": [
+        "10:30 Wake up",
+        "11:00 After brushing - Soaked almonds, dates and milk",
+        "11:00 Cook starts",
+        "12:00 Breakfast - Upma and omelette",
+        "12:30 Water reminders",
+        "14:30 Gym: Push day",
+        "15:45 After gym - Mass gainer shake",
+        "16:30 Lunch - Chettinad chicken meal",
+        "17:00 Start work",
+        "19:00 Snack - Chana chaat with egg",
+        "21:30 Dinner - Chettinad chicken meal",
+        "02:00 Wind down",
+        "02:30 Lights out"
+      ],
+      "cookIngredients2Portions": [
+        "Chicken breast, boneless: 190 g",
+        "Rice: 110 g",
+        "Toor dal: 15 g",
+        "Vegetables: 150 g",
+        "Tomato: 70 g"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Sun",
+      "trip": null,
+      "work": "off",
+      "workout": "none",
+      "targets": {
+        "kcal": 2150,
+        "protein": 90,
+        "waterMl": 1750
+      },
+      "plannedKcal": 2140,
+      "plannedProtein": 109,
+      "meals": [
+        {
+          "key": "early",
+          "slot": "After brushing",
+          "time": "11:00",
+          "name": "Milk and banana",
+          "madeBy": "you",
+          "kcal": 330,
+          "protein": 9,
+          "components": [
+            "Banana 120g",
+            "Amul Gold milk, 250 ml 250g"
+          ]
+        },
+        {
+          "key": "breakfast",
+          "slot": "Breakfast",
+          "time": "12:00",
+          "name": "Egg bhurji and parathas",
+          "madeBy": "cook",
+          "kcal": 420,
+          "protein": 17,
+          "components": [
+            "Egg bhurji, 3 eggs 100g",
+            "Parathas ×2 100g"
+          ]
+        },
+        {
+          "key": "lunch",
+          "slot": "Lunch",
+          "time": "16:00",
+          "name": "Chicken curry and rice",
+          "madeBy": "cook",
+          "kcal": 550,
+          "protein": 33,
+          "components": [
+            "Rice 160g",
+            "Chicken curry, breast 120g",
+            "Salad 50g",
+            "Dal 100g"
+          ]
+        },
+        {
+          "key": "extra",
+          "slot": "Snack",
+          "time": "18:30",
+          "name": "Chana chaat with egg",
+          "madeBy": "extra",
+          "kcal": 290,
+          "protein": 17,
+          "components": [
+            "Boiled chana 120g",
+            "Boiled egg 50g",
+            "Onion and tomato 40g"
+          ]
+        },
+        {
+          "key": "dinner",
+          "slot": "Dinner",
+          "time": "21:00",
+          "name": "Chicken curry and rice",
+          "madeBy": "cook",
+          "kcal": 550,
+          "protein": 33,
+          "components": [
+            "Rice 160g",
+            "Chicken curry, breast 120g",
+            "Salad 50g",
+            "Dal 100g"
+          ]
+        }
+      ],
+      "timeline": [
+        "10:30 Wake up",
+        "11:00 After brushing - Milk and banana",
+        "11:00 Cook starts",
+        "12:00 Breakfast - Egg bhurji and parathas",
+        "12:30 Water reminders",
+        "16:00 Lunch - Chicken curry and rice",
+        "18:30 Snack - Chana chaat with egg",
+        "21:00 Dinner - Chicken curry and rice",
+        "02:00 Wind down",
+        "02:30 Lights out"
+      ],
+      "cookIngredients2Portions": [
+        "Chicken breast, boneless: 190 g",
+        "Rice: 110 g",
+        "Toor dal: 40 g",
+        "Vegetables: 110 g"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Mon",
+      "trip": null,
+      "work": "office",
+      "workout": "Push",
+      "targets": {
+        "kcal": 2400,
+        "protein": 90,
+        "waterMl": 2250
+      },
+      "plannedKcal": 2690,
+      "plannedProtein": 130,
+      "meals": [
+        {
+          "key": "early",
+          "slot": "After brushing",
+          "time": "11:00",
+          "name": "Soaked almonds, dates and milk",
+          "madeBy": "you",
+          "kcal": 300,
+          "protein": 9,
+          "components": [
+            "Soaked almonds ×8 10g",
+            "Dates ×3 24g",
+            "Amul Gold milk, 200 ml 200g"
+          ]
+        },
+        {
+          "key": "breakfast",
+          "slot": "Breakfast",
+          "time": "12:00",
+          "name": "Masala dosa and eggs",
+          "madeBy": "cook",
+          "kcal": 420,
+          "protein": 16,
+          "components": [
+            "Masala dosa ×2 200g",
+            "Boiled eggs ×2 70g",
+            "Sambar 100g"
+          ]
+        },
+        {
+          "key": "post",
+          "slot": "After gym",
+          "time": "15:45",
+          "name": "Mass gainer shake",
+          "madeBy": "you",
+          "kcal": 560,
+          "protein": 28,
+          "components": [
+            "Maxxn mass gainer, 1 serving 75g",
+            "Amul Gold milk, 300 ml 300g"
+          ]
+        },
+        {
+          "key": "lunch",
+          "slot": "Lunch",
+          "time": "16:30",
+          "name": "Chicken biryani",
+          "madeBy": "cook",
+          "kcal": 590,
+          "protein": 29,
+          "components": [
+            "Biryani rice 180g",
+            "Biryani chicken, breast 100g",
+            "Boiled egg 30g",
+            "Raita 80g"
+          ]
+        },
+        {
+          "key": "extra",
+          "slot": "Snack",
+          "time": "19:00",
+          "name": "Boiled eggs",
+          "madeBy": "extra",
+          "kcal": 230,
+          "protein": 19,
+          "components": [
+            "Boiled eggs ×3 150g"
+          ]
+        },
+        {
+          "key": "dinner",
+          "slot": "Dinner",
+          "time": "21:30",
+          "name": "Chicken biryani",
+          "madeBy": "cook",
+          "kcal": 590,
+          "protein": 29,
+          "components": [
+            "Biryani rice 180g",
+            "Biryani chicken, breast 100g",
+            "Boiled egg 30g",
+            "Raita 80g"
+          ]
+        }
+      ],
+      "timeline": [
+        "10:30 Wake up",
+        "11:00 After brushing - Soaked almonds, dates and milk",
+        "11:00 Cook starts",
+        "12:00 Breakfast - Masala dosa and eggs",
+        "12:30 Water reminders",
+        "14:30 Gym: Push day",
+        "15:45 After gym - Mass gainer shake",
+        "16:30 Lunch - Chicken biryani",
+        "17:00 Start work",
+        "19:00 Snack - Boiled eggs",
+        "21:30 Dinner - Chicken biryani",
+        "02:00 Wind down",
+        "02:30 Lights out"
+      ],
+      "cookIngredients2Portions": [
+        "Chicken breast, boneless: 240 g",
+        "Eggs: 2",
+        "Basmati rice: 130 g",
+        "Curd: 160 g"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "Mon",
+      "trip": "Palakkad, Kerala",
+      "work": "wfh",
+      "workout": "none",
+      "targets": {
+        "kcal": 2150,
+        "protein": 90,
+        "waterMl": 1750
+      },
+      "plannedKcal": 2150,
+      "plannedProtein": 92,
+      "meals": [
+        {
+          "key": "breakfast",
+          "slot": "Breakfast",
+          "time": "11:15",
+          "name": "Puttu, kadala and eggs",
+          "madeBy": "home",
+          "kcal": 470,
+          "protein": 21,
+          "components": [
+            "Puttu 150g",
+            "Boiled eggs ×2 80g",
+            "Kadala curry 110g"
+          ]
+        },
+        {
+          "key": "lunch",
+          "slot": "Lunch",
+          "time": "15:15",
+          "name": "Matta rice and nadan chicken curry",
+          "madeBy": "home",
+          "kcal": 650,
+          "protein": 34,
+          "components": [
+            "Matta rice 210g",
+            "Nadan chicken curry, breast 140g",
+            "Avial 90g"
+          ]
+        },
+        {
+          "key": "snack",
+          "slot": "Evening snack",
+          "time": "18:00",
+          "name": "Pazham pori and chaya",
+          "madeBy": "home",
+          "kcal": 410,
+          "protein": 7,
+          "components": [
+            "Pazham pori ×2 120g",
+            "Chaya with milk, 150 ml 150g"
+          ]
+        },
+        {
+          "key": "dinner",
+          "slot": "Dinner",
+          "time": "20:30",
+          "name": "Porotta and chicken roast",
+          "madeBy": "home",
+          "kcal": 620,
+          "protein": 30,
+          "components": [
+            "Kerala porotta ×2 140g",
+            "Chicken roast, breast 140g"
+          ]
+        }
+      ],
+      "timeline": [
+        "10:30 Wake up",
+        "11:15 Breakfast - Puttu, kadala and eggs",
+        "12:30 Water reminders",
+        "15:15 Lunch - Matta rice and nadan chicken curry",
+        "17:00 Start work from home",
+        "18:00 Evening snack - Pazham pori and chaya",
+        "20:30 Dinner - Porotta and chicken roast",
+        "02:00 Wind down",
+        "02:30 Lights out"
+      ],
+      "cookIngredients2Portions": null
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "Mon",
+      "trip": "Dubai",
+      "work": "off",
+      "workout": "none",
+      "targets": {
+        "kcal": 2150,
+        "protein": 90,
+        "waterMl": 1750
+      },
+      "plannedKcal": 2160,
+      "plannedProtein": 100,
+      "meals": [
+        {
+          "key": "breakfast",
+          "slot": "Breakfast",
+          "time": "09:15",
+          "name": "Zaatar manakish and eggs",
+          "madeBy": "out",
+          "kcal": 470,
+          "protein": 17,
+          "components": [
+            "Zaatar manakish 110g",
+            "Boiled eggs ×2 70g",
+            "Labneh 40g"
+          ]
+        },
+        {
+          "key": "lunch",
+          "slot": "Lunch",
+          "time": "anytime",
+          "name": "Chicken shawarma and laban",
+          "madeBy": "out",
+          "kcal": 660,
+          "protein": 35,
+          "components": [
+            "Wrap bread 120g",
+            "Chicken shawarma 150g",
+            "Garlic sauce 20g",
+            "Laban, 250 ml 180g"
+          ]
+        },
+        {
+          "key": "snack",
+          "slot": "Snack on the go",
+          "time": "anytime",
+          "name": "Dates, nuts and laban",
+          "madeBy": "out",
+          "kcal": 430,
+          "protein": 12,
+          "components": [
+            "Dates ×5 40g",
+            "Almonds and cashews 30g",
+            "Laban, 250 ml 250g"
+          ]
+        },
+        {
+          "key": "dinner",
+          "slot": "Dinner",
+          "time": "20:30",
+          "name": "Shish tawook plate",
+          "madeBy": "out",
+          "kcal": 600,
+          "protein": 36,
+          "components": [
+            "Pita ×2 90g",
+            "Shish tawook 150g",
+            "Hummus 70g",
+            "Garlic sauce 20g"
+          ]
+        }
+      ],
+      "timeline": [
+        "08:30 Wake up",
+        "09:15 Breakfast - Zaatar manakish and eggs",
+        "10:15 Free time",
+        "10:30 Water reminders",
+        "anytime Lunch - Chicken shawarma and laban",
+        "anytime Snack on the go - Dates, nuts and laban",
+        "20:30 Dinner - Shish tawook plate",
+        "00:00 Wind down",
+        "00:30 Lights out"
+      ],
+      "cookIngredients2Portions": null
+    }
+  ],
+  "cookMessage_2026_12_14": "Menu for Monday\nPlease use boneless chicken breast for all chicken dishes.\n\nBreakfast: Masala dosa and eggs\nIngredients:\n• Eggs: 2\n• Dosa batter: 160 g\n• Toor dal: 15 g\n• Potato: 120 g\n• Vegetables: 35 g\n\nLunch and dinner: Chicken biryani (2 portions)\nIngredients:\n• Chicken breast, boneless: 240 g\n• Eggs: 2\n• Basmati rice: 130 g\n• Curd: 160 g\nEach box should hold about: Biryani rice 180 g, Biryani chicken 100 g, Boiled egg 30 g, Raita 80 g.\nPack one for lunch and keep the other in the fridge for dinner.\n\nAlso please:\n• Boil 3 eggs (10 minutes), peel and keep in the fridge\n\nThank you!",
+  "awayMessage_kerala": "Hi! I'll be away from December 5 to December 12, so there's no cooking needed on those days.\n\nPlease come back on December 13. I'll send that day's menu the night before.\n\nThank you!",
+  "adjustExample": {
+    "_desc": "On 2026-12-03 the user marks lunch done at 14:30 (870 min) instead of 16:30. Later meals shift by the same offset (clamped -120..+180 min, rounded to 5, never later than bedtime-30). Gym does not move.",
+    "result": [
+      {
+        "id": "extra",
+        "from": "19:00",
+        "to": "17:00"
+      },
+      {
+        "id": "dinner",
+        "from": "21:30",
+        "to": "19:30"
+      }
+    ]
+  },
+  "cycleExample": [
+    {
+      "date": "2026-12-02",
+      "day": 3,
+      "period": true,
+      "predicted": false,
+      "next": "2026-12-28",
+      "inDays": 26
+    },
+    {
+      "date": "2026-12-29",
+      "day": 2,
+      "period": true,
+      "predicted": true,
+      "next": "2027-01-25",
+      "inDays": 27
+    }
+  ]
+}
